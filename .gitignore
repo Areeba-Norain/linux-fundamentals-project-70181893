@@ -1,0 +1,6 @@
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+backups/
+logs/
